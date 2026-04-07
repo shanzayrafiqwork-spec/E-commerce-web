@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Collection — Shanzay Modest Wear</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">Shanzay <span>Modest Wear</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Collection</a></li>
+      <li><a href="products.html?cat=new">New Arrivals</a></li>
+      <li><a href="products.html?cat=sale">Sale</a></li>
+      <li><a href="index.html#about">Our Story</a></li>
+    </ul>
+    <div class="nav-icons">
+      <a href="#"><i class="fa-regular fa-user"></i></a>
+      <a href="#"><i class="fa-regular fa-heart"></i></a>
+      <a href="cart.html" style="position:relative">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <section class="page-hero">
+    <h1>Our Collection</h1>
+    <p>Discover 120+ handpicked abayas for every occasion · Karachi, Pakistan</p>
+  </section>
+
+  <div class="shop-layout">
+    <aside class="filter-sidebar">
+      <div class="filter-group">
+        <h4>Category</h4>
+        <div class="filter-option"><input type="checkbox" id="classic" checked/><label for="classic">Classic Abayas <span>(42)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="embroidered"/><label for="embroidered">Embroidered <span>(28)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="casual"/><label for="casual">Casual Wear <span>(35)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="bridal"/><label for="bridal">Bridal & Event <span>(19)</span></label></div>
+        <div class="filter-option"><input type="checkbox" id="printed"/><label for="printed">Printed <span>(15)</span></label></div>
+      </div>
+      <div class="filter-group">
+        <h4>Fabric</h4>
+        <div class="filter-option"><input type="checkbox" id="nida" checked/><label for="nida">Nida</label></div>
+        <div class="filter-option"><input type="checkbox" id="chiffon"/><label for="chiffon">Chiffon</label></div>
+        <div class="filter-option"><input type="checkbox" id="crepe"/><label for="crepe">Japanese Crepe</label></div>
+        <div class="filter-option"><input type="checkbox" id="velvet"/><label for="velvet">Velvet</label></div>
+        <div class="filter-option"><input type="checkbox" id="linen"/><label for="linen">Linen</label></div>
+      </div>
+      <div class="filter-group">
+        <h4>Color</h4>
+        <div class="color-filter">
+          <div class="color-swatch active" style="background:#3d2530" title="Black"></div>
+          <div class="color-swatch" style="background:#2c4a6e" title="Navy"></div>
+          <div class="color-swatch" style="background:#c9a84c" title="Gold"></div>
+          <div class="color-swatch" style="background:#e8b4b8" title="Rose"></div>
+          <div class="color-swatch" style="background:#f5f0e8" title="Ivory"></div>
+          <div class="color-swatch" style="background:#6b4423" title="Coffee"></div>
+          <div class="color-swatch" style="background:#3d5a3e" title="Green"></div>
+          <div class="color-swatch" style="background:#7a4069" title="Mauve"></div>
+          <div class="color-swatch" style="background:#b5a190" title="Beige"></div>
+          <div class="color-swatch" style="background:#98d8c0" title="Mint"></div>
+        </div>
+      </div>
+      <div class="filter-group">
+        <h4>Price Range</h4>
+        <input type="range" class="price-range" min="3000" max="25000" value="15000" oninput="document.getElementById('priceVal').textContent='PKR '+parseInt(this.value).toLocaleString()"/>
+        <div class="price-labels"><span>PKR 3,000</span><span id="priceVal">PKR 15,000</span></div>
+      </div>
+      <div class="filter-group">
+        <h4>Size</h4>
+        <div style="display:flex;flex-wrap:wrap;gap:7px;">
+          <span style="padding:6px 13px;border:1px solid var(--border);font-size:.72rem;color:var(--soft-text);cursor:pointer;">XS</span>
+          <span style="padding:6px 13px;border:1px solid var(--border);font-size:.72rem;color:var(--soft-text);cursor:pointer;">S</span>
+          <span style="padding:6px 13px;border:1px solid var(--rose);background:var(--rose);font-size:.72rem;color:#fff;cursor:pointer;">M</span>
+          <span style="padding:6px 13px;border:1px solid var(--border);font-size:.72rem;color:var(--soft-text);cursor:pointer;">L</span>
+          <span style="padding:6px 13px;border:1px solid var(--border);font-size:.72rem;color:var(--soft-text);cursor:pointer;">XL</span>
+          <span style="padding:6px 13px;border:1px solid var(--border);font-size:.72rem;color:var(--soft-text);cursor:pointer;">XXL</span>
+        </div>
+      </div>
+    </aside>
+
+    <div>
+      <div class="shop-header">
+        <p>Showing <strong>24</strong> of <strong>120</strong> products</p>
+        <select class="sort-select">
+          <option>Featured</option>
+          <option>Newest First</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+        </select>
+      </div>
+      <div class="all-products" id="productsGrid"></div>
+      <div style="display:flex;justify-content:center;gap:7px;margin-top:48px;">
+        <button style="width:38px;height:38px;background:var(--mauve);color:#fff;border:none;cursor:pointer;font-family:'Cormorant Garamond',serif;">1</button>
+        <button style="width:38px;height:38px;background:none;border:1px solid var(--border);color:var(--soft-text);cursor:pointer;font-family:'Cormorant Garamond',serif;">2</button>
+        <button style="width:38px;height:38px;background:none;border:1px solid var(--border);color:var(--soft-text);cursor:pointer;font-family:'Cormorant Garamond',serif;">3</button>
+        <button style="width:38px;height:38px;background:none;border:1px solid var(--border);color:var(--soft-text);cursor:pointer;font-family:'Cormorant Garamond',serif;">→</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Shanzay <span>Modest Wear</span></a>
+        <p>Born from a passion for beautiful abayas. Curated with love, right here in Karachi.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/shan_zayrafiq?igsh=ZW8xbTg0eHVpMjIz" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/923332231320" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:03332231320"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a href="products.html">All Abayas</a></li><li><a href="products.html?cat=new">New Arrivals</a></li><li><a href="products.html?cat=sale">Sale</a></li><li><a href="products.html?cat=bridal">Bridal</a></li></ul></div>
+      <div class="footer-col"><h4>Help</h4><ul><li><a href="#">Size Guide</a></li><li><a href="#">Shipping Info</a></li><li><a href="#">Returns</a></li><li><a href="#">Track Order</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="#">📍 Karachi, Pakistan</a></li><li><a href="tel:03332231320">📞 0333 2231320</a></li><li><a href="https://www.instagram.com/shan_zayrafiq?igsh=ZW8xbTg0eHVpMjIz" target="_blank">📸 @shan_zayrafiq</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shanzay Modest Wear · Karachi. All rights reserved.</p>
+      <p>Made with 🌸 by Shanzay Rafiq</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>renderProductsGrid();</script>
+</body>
+</html>

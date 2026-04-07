@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Your Cart — Shanzay Modest Wear</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">Shanzay <span>Modest Wear</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Collection</a></li>
+      <li><a href="products.html?cat=new">New Arrivals</a></li>
+      <li><a href="products.html?cat=sale">Sale</a></li>
+      <li><a href="index.html#about">Our Story</a></li>
+    </ul>
+    <div class="nav-icons">
+      <a href="#"><i class="fa-regular fa-user"></i></a>
+      <a href="#"><i class="fa-regular fa-heart"></i></a>
+      <a href="cart.html" style="position:relative">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <div class="cart-page">
+    <h1>Shopping Bag</h1>
+
+    <div id="emptyCart" style="display:none;text-align:center;padding:80px 0;">
+      <div style="font-size:5rem;margin-bottom:18px;">🛍️</div>
+      <h3 style="font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--text);margin-bottom:14px;">Your bag is empty</h3>
+      <p style="font-family:'Cormorant Garamond',serif;color:var(--soft-text);font-size:1.1rem;margin-bottom:28px;">Start adding beautiful abayas to your collection 🌸</p>
+      <a href="products.html" class="btn-primary"><span>Continue Shopping</span></a>
+    </div>
+
+    <div id="cartContent" class="cart-layout">
+      <div>
+        <table class="cart-table">
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Size</th>
+              <th>Qty</th>
+              <th>Price</th>
+              <th></th>
+            </tr>
+          </thead>
+          <tbody id="cartTableBody"></tbody>
+        </table>
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-top:28px;padding-top:22px;border-top:1px solid var(--border);">
+          <a href="products.html" style="font-family:'Jost',sans-serif;font-size:.68rem;letter-spacing:2px;text-transform:uppercase;color:var(--soft-text);text-decoration:none;">← Continue Shopping</a>
+          <button onclick="clearCart()" style="background:none;border:1px solid var(--border);padding:9px 18px;font-family:'Jost',sans-serif;font-size:.62rem;letter-spacing:2px;text-transform:uppercase;color:#bbb;cursor:pointer;">Clear Cart</button>
+        </div>
+      </div>
+
+      <aside class="order-summary">
+        <h3>Order Summary</h3>
+        <div class="summary-row"><span>Subtotal (<span id="itemCount">0</span> items)</span><span id="summarySubtotal">PKR 0</span></div>
+        <div class="summary-row"><span>Shipping</span><span id="shippingCost">PKR 200</span></div>
+        <div class="summary-row" id="discountRow" style="display:none;color:var(--deep-rose);"><span>Discount</span><span id="discountAmt">- PKR 0</span></div>
+        <div class="summary-row total"><span>Total</span><span id="summaryTotal">PKR 0</span></div>
+        <div class="coupon-input">
+          <input type="text" id="couponInput" placeholder="Coupon code"/>
+          <button onclick="applyCoupon()">Apply</button>
+        </div>
+        <div id="couponMsg" style="font-size:.72rem;margin-bottom:14px;display:none;"></div>
+        <a href="#" class="checkout-btn" onclick="checkout()">Proceed to Checkout</a>
+        <p style="text-align:center;font-size:.67rem;color:#bbb;margin-top:14px;font-family:'Jost',sans-serif;">🔒 Secure Checkout</p>
+        <div class="payment-icons">
+          <span class="payment-icon">JazzCash</span>
+          <span class="payment-icon">EasyPaisa</span>
+          <span class="payment-icon">COD</span>
+        </div>
+        <div style="margin-top:18px;padding:13px;background:var(--blush);border-left:3px solid var(--rose);">
+          <p style="font-size:.72rem;color:var(--soft-text);font-family:'Jost',sans-serif;">🚚 Free shipping on orders over <strong>PKR 5,000</strong></p>
+        </div>
+        <div style="margin-top:14px;padding:13px;background:var(--blush);border-left:3px solid var(--rose);">
+          <p style="font-size:.72rem;color:var(--soft-text);font-family:'Jost',sans-serif;">
+            💬 Order via WhatsApp:
+            <a href="https://wa.me/923332231320" target="_blank" style="color:var(--mauve);font-weight:600;">0333 2231320</a>
+          </p>
+        </div>
+      </aside>
+    </div>
+  </div>
+
+  <!-- You May Also Like -->
+  <section class="featured" style="padding:60px 5%;">
+    <div class="section-header">
+      <span class="section-tag">Handpicked For You</span>
+      <h2 class="section-title">You May Also <em>Like</em></h2>
+      <div class="divider"><span>✿</span></div>
+    </div>
+    <div class="products-grid" style="max-width:900px;margin:0 auto;">
+      <div class="product-card">
+        <div class="product-img" style="padding:0;overflow:hidden;">
+          <img src="images/abaya-green.jpg" alt="Forest Green Abaya" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+          <div class="product-actions">
+            <button class="btn-cart" onclick="addToCart('Forest Green Abaya',8200,'M','🌿')">Add to Cart</button>
+            <button class="btn-wish">♡</button>
+          </div>
+        </div>
+        <div class="product-info"><h3>Forest Green Abaya</h3><p class="fabric">Pure Linen</p><div class="price-row"><span class="price">PKR 8,200</span></div></div>
+      </div>
+      <div class="product-card">
+        <span class="product-badge new">New</span>
+        <div class="product-img" style="padding:0;overflow:hidden;">
+          <img src="images/abaya-camel.jpg" alt="Camel Embroidered Abaya" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+          <div class="product-actions">
+            <button class="btn-cart" onclick="addToCart('Camel Embroidered Abaya',8800,'M','☕')">Add to Cart</button>
+            <button class="btn-wish">♡</button>
+          </div>
+        </div>
+        <div class="product-info"><h3>Camel Embroidered Abaya</h3><p class="fabric">Imported Nida</p><div class="price-row"><span class="price">PKR 8,800</span></div></div>
+      </div>
+      <div class="product-card">
+        <div class="product-img" style="padding:0;overflow:hidden;">
+          <img src="images/abaya-champagne.jpg" alt="Champagne Bridal Abaya" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+          <div class="product-actions">
+            <button class="btn-cart" onclick="addToCart('Champagne Bridal Abaya',22000,'M','✨')">Add to Cart</button>
+            <button class="btn-wish">♡</button>
+          </div>
+        </div>
+        <div class="product-info"><h3>Champagne Bridal Abaya</h3><p class="fabric">Premium Silk + Lace</p><div class="price-row"><span class="price">PKR 22,000</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Shanzay <span>Modest Wear</span></a>
+        <p>Born from a passion for beautiful abayas. Curated with love, right here in Karachi.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/shan_zayrafiq?igsh=ZW8xbTg0eHVpMjIz" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/923332231320" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:03332231320"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="footer-col"><h4>Shop</h4><ul><li><a href="products.html">All Abayas</a></li><li><a href="products.html?cat=new">New Arrivals</a></li><li><a href="products.html?cat=sale">Sale</a></li></ul></div>
+      <div class="footer-col"><h4>Help</h4><ul><li><a href="#">Size Guide</a></li><li><a href="#">Shipping Info</a></li><li><a href="#">Returns</a></li></ul></div>
+      <div class="footer-col"><h4>Contact</h4><ul><li><a href="#">📍 Karachi, Pakistan</a></li><li><a href="tel:03332231320">📞 0333 2231320</a></li><li><a href="https://www.instagram.com/shan_zayrafiq?igsh=ZW8xbTg0eHVpMjIz" target="_blank">📸 @shan_zayrafiq</a></li></ul></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shanzay Modest Wear · Karachi. All rights reserved.</p>
+      <p>Made with 🌸 by Shanzay Rafiq</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>renderCartPage();</script>
+</body>
+</html>

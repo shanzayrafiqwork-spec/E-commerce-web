@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shanzay Modest Wear — Karachi</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- ══ NAVBAR ══ -->
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">Shanzay <span>Modest Wear</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Collection</a></li>
+      <li><a href="products.html?cat=new">New Arrivals</a></li>
+      <li><a href="products.html?cat=sale">Sale</a></li>
+      <li><a href="#about">Our Story</a></li>
+    </ul>
+    <div class="nav-icons">
+      <a href="#"><i class="fa-regular fa-user"></i></a>
+      <a href="#"><i class="fa-regular fa-heart"></i></a>
+      <a href="cart.html" style="position:relative">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="cart-count" id="cartCount">0</span>
+      </a>
+    </div>
+    <div class="hamburger" id="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-left">
+      <p class="hero-tag fade-in fade-in-delay-1">✿ New Arrivals 2025 · Karachi</p>
+      <span class="hero-script fade-in fade-in-delay-1">Modest. Graceful. You.</span>
+      <h1 class="hero-title fade-in fade-in-delay-2">
+        Dressed in<br><em>Elegance &</em><br>Faith
+      </h1>
+      <p class="hero-desc fade-in fade-in-delay-3">
+        Handpicked abayas crafted for the modern Pakistani woman — where modest fashion feels effortlessly beautiful.
+      </p>
+      <div class="hero-buttons fade-in fade-in-delay-3">
+        <a href="products.html" class="btn-primary"><span>Shop Collection</span></a>
+        <a href="#about" class="btn-outline">Our Story</a>
+      </div>
+      <div class="hero-stats fade-in fade-in-delay-3">
+        <div class="stat"><h3>200+</h3><p>Designs</p></div>
+        <div class="stat"><h3>5K+</h3><p>Happy Clients</p></div>
+        <div class="stat"><h3>Karachi</h3><p>Based</p></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-visual">
+        <span class="big-icon">🌸</span>
+        <p>Shanzay Modest Wear</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CATEGORIES ══ -->
+  <section class="categories">
+    <div class="section-header">
+      <span class="section-tag">Browse by Style</span>
+      <h2 class="section-title">Our <em>Collections</em></h2>
+      <div class="divider"><span>✿</span></div>
+    </div>
+    <div class="categories-grid">
+      <div class="category-card" onclick="location.href='products.html?cat=classic'">
+        <div class="cat-img">🌙</div>
+        <div class="cat-overlay"></div>
+        <div class="cat-info"><h3>Classic Abayas</h3><p>42 Designs</p></div>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?cat=embroidered'">
+        <div class="cat-img">✨</div>
+        <div class="cat-overlay"></div>
+        <div class="cat-info"><h3>Embroidered</h3><p>28 Designs</p></div>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?cat=casual'">
+        <div class="cat-img">🌸</div>
+        <div class="cat-overlay"></div>
+        <div class="cat-info"><h3>Casual Wear</h3><p>35 Designs</p></div>
+      </div>
+      <div class="category-card" onclick="location.href='products.html?cat=bridal'">
+        <div class="cat-img">👑</div>
+        <div class="cat-overlay"></div>
+        <div class="cat-info"><h3>Bridal & Event</h3><p>19 Designs</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FEATURED PRODUCTS ══ -->
+  <section class="featured">
+    <div class="section-header">
+      <span class="section-tag">Hand-Picked Selection</span>
+      <h2 class="section-title">Featured <em>Abayas</em></h2>
+      <div class="divider"><span>✿</span></div>
+    </div>
+    <div class="products-grid">
+      <div class="product-card">
+        <span class="product-badge new">New</span>
+        <div class="product-img" style="padding:0;overflow:hidden;">
+          <img src="images/abaya-black.jpg" alt="Classic Black Abaya" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+          <div class="product-actions">
+            <button class="btn-cart" onclick="addToCart('Classic Black Abaya',7500,'M','🌙')">Add to Cart</button>
+            <button class="btn-wish">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Classic Black Abaya</h3>
+          <p class="fabric">Nida Fabric</p>
+          <div class="price-row"><span class="price">PKR 7,500</span></div>
+          <div class="colors">
+            <div class="color-dot" style="background:#1a1410" title="Black"></div>
+            <div class="color-dot" style="background:#2c4a6e" title="Navy"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <span class="product-badge sale">Sale</span>
+        <div class="product-img" style="padding:0;overflow:hidden;">
+          <img src="images/abaya-ivory.jpg" alt="Ivory Lace Abaya" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+          <div class="product-actions">
+            <button class="btn-cart" onclick="addToCart('Ivory Lace Abaya',12000,'M','🕊️')">Add to Cart</button>
+            <button class="btn-wish">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Ivory Lace Abaya</h3>
+          <p class="fabric">Chiffon & Lace</p>
+          <div class="price-row">
+            <span class="price">PKR 12,000</span>
+            <span class="price-old">PKR 16,000</span>
+          </div>
+          <div class="colors">
+            <div class="color-dot" style="background:#f5f0e8" title="Ivory"></div>
+            <div class="color-dot" style="background:#d4c5b0" title="Cream"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-img" style="padding:0;overflow:hidden;">
+          <img src="images/abaya-pink.jpg" alt="Dusty Rose Abaya" style="width:100%;height:100%;object-fit:cover;display:block;"/>
+          <div class="product-actions">
+            <button class="btn-cart" onclick="addToCart('Dusty Rose Abaya',9500,'M','🌸')">Add to Cart</button>
+            <button class="btn-wish">♡</button>
+          </div>
+        </div>
+        <div class="product-info">
+          <h3>Dusty Rose Abaya</h3>
+          <p class="fabric">Japanese Crepe</p>
+          <div class="price-row"><span class="price">PKR 9,500</span></div>
+          <div class="colors">
+            <div class="color-dot" style="background:#e8b4b8" title="Pink"></div>
+            <div class="color-dot" style="background:#f5f0e8" title="Ivory"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:48px;">
+      <a href="products.html" class="btn-primary"><span>View All Products</span></a>
+    </div>
+  </section>
+
+  <!-- ══ ABOUT / STORY ══ -->
+  <section class="about-section" id="about">
+    <div class="about-visual">
+      <div class="about-frame">🌸</div>
+      <span class="about-name-tag">Shanzay Rafiq</span>
+    </div>
+    <div class="about-content">
+      <span class="section-tag">Our Story</span>
+      <h2>Born from <em>Passion</em></h2>
+      <span class="about-script">With love, from Karachi</span>
+      <p>
+        Shanzay Modest Wear was born from a simple, heartfelt love — a passion for beautiful abayas. What started as a personal obsession with finding the perfect abaya soon became a mission: to curate a collection that every modest woman in Pakistan deserves to wear.
+      </p>
+      <p>
+        Every piece in our collection is carefully chosen with you in mind — the fabric, the fit, the finish. Because we believe that dressing modestly should never mean compromising on beauty, confidence, or style.
+      </p>
+      <span class="about-signature">Shanzay Rafiq</span>
+      <div class="about-badges">
+        <span class="badge">📍 Karachi, Pakistan</span>
+        <span class="badge">✿ Premium Quality</span>
+        <span class="badge">🚚 Nationwide Delivery</span>
+        <span class="badge">💛 Made with Love</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FEATURES STRIP ══ -->
+  <div class="features-strip">
+    <div class="feature-tile">
+      <span class="icon">🧵</span>
+      <h4>Premium Fabrics</h4>
+      <p>Imported Nida, Chiffon & Crepe</p>
+    </div>
+    <div class="feature-tile">
+      <span class="icon">✂️</span>
+      <h4>Custom Sizing</h4>
+      <p>Tailored to your measurements</p>
+    </div>
+    <div class="feature-tile">
+      <span class="icon">📦</span>
+      <h4>Fast Delivery</h4>
+      <p>All across Pakistan</p>
+    </div>
+    <div class="feature-tile">
+      <span class="icon">🔄</span>
+      <h4>Easy Returns</h4>
+      <p>Hassle-free 7-day policy</p>
+    </div>
+  </div>
+
+  <!-- ══ TESTIMONIALS ══ -->
+  <section class="testimonials">
+    <div class="section-header">
+      <span class="section-tag">Customer Love</span>
+      <h2 class="section-title">What They <em>Say</em></h2>
+      <div class="divider"><span>✿</span></div>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>The quality is absolutely stunning. My abaya is so soft and the finishing is perfect. Will definitely be ordering more from Shanzay!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">👩</div>
+          <div class="reviewer-info"><h4>Fatima Malik</h4><span>Karachi</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>I ordered the embroidered abaya for my sister's wedding. Everyone kept asking where it was from! Absolutely beautiful craftsmanship.</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">👩‍🦱</div>
+          <div class="reviewer-info"><h4>Zara Ahmed</h4><span>Lahore</span></div>
+        </div>
+      </div>
+      <div class="testimonial-card">
+        <div class="stars">★★★★★</div>
+        <p>Fast delivery and lovely packaging. The abaya fit perfectly. Shanzay Modest Wear never disappoints — highly recommend!</p>
+        <div class="reviewer">
+          <div class="reviewer-avatar">🧕</div>
+          <div class="reviewer-info"><h4>Sana Hussain</h4><span>Islamabad</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CONNECT ══ -->
+  <section class="connect-section">
+    <h2>Get in <em>Touch</em></h2>
+    <p>We'd love to hear from you — place an order, ask a question, or just say salam! 🌸</p>
+    <div class="connect-cards">
+      <a href="tel:03332231320" class="connect-card">
+        <span class="cc-icon">📞</span>
+        <div>
+          <div class="cc-label">Call / WhatsApp</div>
+          <div class="cc-text">0333 2231320</div>
+        </div>
+      </a>
+      <a href="https://wa.me/923332231320" target="_blank" class="connect-card">
+        <span class="cc-icon"><i class="fa-brands fa-whatsapp" style="color:#25d366"></i></span>
+        <div>
+          <div class="cc-label">WhatsApp Order</div>
+          <div class="cc-text">Chat with Us</div>
+        </div>
+      </a>
+      <a href="https://www.instagram.com/shan_zayrafiq?igsh=ZW8xbTg0eHVpMjIz" target="_blank" class="connect-card">
+        <span class="cc-icon"><i class="fa-brands fa-instagram" style="color:#e1306c"></i></span>
+        <div>
+          <div class="cc-label">Instagram</div>
+          <div class="cc-text">@shan_zayrafiq</div>
+        </div>
+      </a>
+      <a href="#" class="connect-card">
+        <span class="cc-icon">📍</span>
+        <div>
+          <div class="cc-label">Location</div>
+          <div class="cc-text">Karachi, Pakistan</div>
+        </div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ══ NEWSLETTER ══ -->
+  <section class="newsletter">
+    <h2>Stay in <em>Style</em></h2>
+    <p>Subscribe for new arrivals, exclusive deals & style inspiration</p>
+    <div class="newsletter-form">
+      <input type="email" placeholder="Your email address"/>
+      <button>Subscribe</button>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="nav-logo">Shanzay <span>Modest Wear</span></a>
+        <p>Born from a passion for beautiful abayas. Curated with love for the modern Pakistani woman, right here in Karachi.</p>
+        <div class="social-links">
+          <a href="https://www.instagram.com/shan_zayrafiq?igsh=ZW8xbTg0eHVpMjIz" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://wa.me/923332231320" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="tel:03332231320"><i class="fa-solid fa-phone"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Shop</h4>
+        <ul>
+          <li><a href="products.html">All Abayas</a></li>
+          <li><a href="products.html?cat=new">New Arrivals</a></li>
+          <li><a href="products.html?cat=sale">Sale</a></li>
+          <li><a href="products.html?cat=bridal">Bridal</a></li>
+          <li><a href="products.html?cat=casual">Casual</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <ul>
+          <li><a href="#">Size Guide</a></li>
+          <li><a href="#">Shipping Info</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Track Order</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="#">📍 Karachi, Pakistan</a></li>
+          <li><a href="tel:03332231320">📞 0333 2231320</a></li>
+          <li><a href="https://www.instagram.com/shan_zayrafiq?igsh=ZW8xbTg0eHVpMjIz" target="_blank">📸 @shan_zayrafiq</a></li>
+          <li><a href="https://wa.me/923332231320" target="_blank">💬 WhatsApp Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Shanzay Modest Wear · Karachi, Pakistan. All rights reserved.</p>
+      <p>Made with 🌸 by Shanzay Rafiq</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
